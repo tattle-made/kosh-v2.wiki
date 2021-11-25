@@ -6,9 +6,9 @@ November 20, 2021
 
 The word Kosh means repository or fund in Hindi. Tattle Kosh is a repository of content that circulates on social media in India. The more accurate word for our conception of it is, an archive. Why is that useful, you may ask?
 
-Think of the last time you received a message from 'that relative' on a WhatsApp group who has a message for every festival, every news event, every good morning. Now once in a month you may decide you have the time to respond to that relative's message about [worms in face-masks](https://www.thequint.com/news/webqoof/coronavirus-face-masks-are-made-up-of-worms-fact-check). But how would you do that? Messages on WhatsApp don't have an ID and their history isn't easy to track. It would be good to know how old that message is, whether it was photoshopped or whether it has been fact checked. It helps to know if that warning about scary strangers in your neighborhood was just last week also circulating in a neighboring country. 
+Think of the last time you received a message from 'that relative' on a WhatsApp group who has a message for every festival, every news event, every good morning. Now once in a month you may decide you have the time to respond to that relative's message about [worms in face-masks](https://www.thequint.com/news/webqoof/coronavirus-face-masks-are-made-up-of-worms-fact-check). But how would you do that? Messages on WhatsApp don't have an ID and their history isn't easy to track. It would be good to know how old that message is, whether it was photoshopped or whether it has been fact checked. It also helps to know if that warning about scary strangers in your neighborhood was just last week also circulating in a neighboring country. 
 
-<img src="https://github.com/tattle-made/docs/blob/master/assets/shambu_large.jpeg" alt="shambu_whatsapp" width="600"> 
+<img src="https://github.com/tattle-made/docs/blob/master/assets/shambu_large.jpeg" alt="shambu_whatsapp" width="800"> 
 
 We can wax eloquent about the importance of archives in slowing and interrupting the fast flows of social media. But we'll leave that for another wiki. Suffice to say that archives allow for personal annotations and collective sense making that can help all of us grapple with the information disorder we see around us. 
 
