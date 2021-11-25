@@ -16,7 +16,7 @@ Archiving content from Indian social media and chat apps is a daunting task, but
 * Scraper to retrieve data from WhatsApp exports
 * A Telegram bot that people can send content to if they wish to push it to the archive.
 * [A list of databases](https://tattle.co.in/datasets) from Indian social media. 
-* A UI with some access control.
+* An archive UI with some access control.
 * A search API for cross-language and image search. 
 
 ### Where Do We Want to Get?
