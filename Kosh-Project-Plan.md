@@ -25,7 +25,7 @@ Archiving content from Indian social media and chat apps is a daunting task, but
 * We want to index all the data that Tattle has collected or tracked so far, and continue to collect into a searchable archive. 
 * We also want to build on the datasets that we already have. 
 
-Here's our full list of tasks for Kosh release and maintenance:
+### Here's our full list of tasks for Kosh release and maintenance:
 
 1. Write and maintain scrapers for various data sources.
 2. Maintain and improve the Core Search Engine:
