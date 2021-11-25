@@ -8,21 +8,21 @@ The word Kosh means repository or fund in Hindi. Tattle Kosh is a repository of 
 
 Think of the last time you received a message from 'that relative' on a WhatsApp group who has a message for every festival, every news event, every good morning. Now once in a month you may decide you have the time to respond to that relative's message about [worms in face-masks](https://www.thequint.com/news/webqoof/coronavirus-face-masks-are-made-up-of-worms-fact-check). But how would you do that? Messages on WhatsApp don't have an ID and their history isn't easy to track. It would be good to know how old that message is, whether it was photoshopped or whether it has been fact checked. It helps to know if that warning about scary strangers in your neighborhood was just last week also circulating in a neighboring country. 
 
-<img src="https://github.com/tattle-made/docs/blob/master/assets/shambu_large.jpeg" alt="shambu_whatsapp" width="500"> 
+<img src="https://github.com/tattle-made/docs/blob/master/assets/shambu_large.jpeg" alt="shambu_whatsapp" width="600"> 
 
-We can wax eloquent about the importance of archives in slowing and interrupting the fast flows of social media. But we'll leave that for another wiki. Suffice to say that archives allow for personal annotations and collective sense making that can help all of us grapple with the information madness we see around us. 
+We can wax eloquent about the importance of archives in slowing and interrupting the fast flows of social media. But we'll leave that for another wiki. Suffice to say that archives allow for personal annotations and collective sense making that can help all of us grapple with the information disorder we see around us. 
 
 Archiving content from Indian social media and chat apps is a daunting task, but we have to get started somewhere. Tattle has been at it for about 18 months and this is what we have so far:
 
 * [Scrapers](https://github.com/tattle-made/factchecking-sites-scraper) for eight+ IFCN certified fact checking sites in India. These scrapers pull text, images and videos of stories written by these sites.
-* Scraper to retrieve data from WhatsApp exports
+* Scraper to retrieve data from WhatsApp exports. You can see a report based on WhatsApp data collection [here](https://tattle.co.in/articles/covid-whatsapp-public-groups/).
 * A Telegram bot that people can send content to if they wish to push it to the archive.
 * [A list of databases](https://tattle.co.in/datasets) from Indian social media. 
 * An archive UI with some access control.
-* A search API for cross-language and image search. 
+* [A search API](https://github.com/tattle-made/tattle-api) for cross-language and image search. 
 
 ### Where Do We Want to Get?
-* We want to index all the data that Tattle has collected so far, and continue to collect into a searchable archive. 
+* We want to index all the data that Tattle has collected or tracked so far, and continue to collect into a searchable archive. 
 * We also want to build on the datasets that we already have. 
 
 Here's our full list of tasks for Kosh release and maintenance:
@@ -37,9 +37,9 @@ Here's our full list of tasks for Kosh release and maintenance:
 
 For the archive to be immediately useable, we need to tackle 2.1, 3 and 4. Here is the scoped task description for the three in more detail.
 
-2.1: 
-3.1 : We need to index the existing [fact checking sites database](https://services.tattle.co.in/khoj/explore/), and [three open access datasets](https://tattle.co.in/datasets/datasets-we-love) from Indian social media into the search API. 
-4 : 
+* 2.1: 
+* 3.1 : We need to index the existing [fact checking sites database](https://services.tattle.co.in/khoj/explore/), and the [three open access datasets](https://tattle.co.in/datasets/datasets-we-love) from Indian social media into the search API. 
+* 4 : 
 
 ### What do we need?
 At the moment the entire integration is being handled by one full stack developer who also has other projects at hand. The final release has a UI component and an ML engineering component. Some of the integration challenges are unexpected (for us) so it has been a continual learning process demanding frequent context switching, which is time intensive. 
