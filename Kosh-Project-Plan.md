@@ -39,8 +39,9 @@ Archiving content from Indian social media and chat apps is a daunting task, but
 At the moment the entire integration is being handled by one full stack developer who also has other projects at hand. The final release has a UI component and an ML engineering component. Some of the integration challenges are unexpected (for us) so it has been a continual learning process demanding frequent context switching, which is time intensive. 
 Given the right skillset and adequate time, the archive can be released in two weeks. We're looking for the following
 
-A. A developer to help us take a working search engine software to production. This will involve deploying elasticsearch, rabbitmq and the search engine onto our kubernetes cluster. A developer with python, ML and devops experience is preferred.
-B. A Full Stack Developer to build admin dashboard and features for the archive. We think that long term sustainability of the project will depend on us being able to train non developers to monitor and maintain the archive. Being able to debug and fix data collection or indexing issues via a UI as opposed to cli or scripting is key. Fluency with the JS stack(nodejs, react) is preferred.
+* A. A developer to help us take a working search engine software to production. This will involve deploying elasticsearch, rabbitmq and the search engine onto our kubernetes cluster. A developer with python, ML and devops experience is preferred.
+
+* B. A Full Stack Developer to build admin dashboard and features for the archive. We think that long term sustainability of the project will depend on us being able to train non developers to monitor and maintain the archive. Being able to debug and fix data collection or indexing issues via a UI as opposed to cli or scripting is key. Fluency with the JS stack(nodejs, react) is preferred.
 
 For the archive to be immediately useable, we need to tackle 2.1, 3 and 4. Here is the scoped task description for the three in more detail.
 
