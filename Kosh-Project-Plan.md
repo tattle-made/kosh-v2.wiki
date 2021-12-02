@@ -33,7 +33,7 @@ Archiving content from Indian social media and chat apps is a daunting task, but
    2. Elastic Search
    3. RabbitMQ
 3. Periodically Index newly scraped dataIndex data from 3 datasources into the search engine
-4. Development and maintenance of Kosh UI Add search related widgets to Kosh UI
+4. Development and maintenance of Kosh UI, for example add search related widgets to Kosh UI
 
 ## What do we need?
 At the moment the entire integration is being handled by one full stack developer who also has other projects at hand. The final release has a UI component and an ML engineering component. Some of the integration challenges are unexpected (for us) so it has been a continual learning process demanding frequent context switching, which is time intensive. 
