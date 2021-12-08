@@ -14,7 +14,7 @@ We can wax eloquent about the importance of archives in slowing and interrupting
 
 Archiving content from Indian social media and chat apps is a daunting task, but we have to get started somewhere. Tattle has been at it for about 18 months and this is what we have so far:
 
-* [Scrapers](https://github.com/tattle-made/factchecking-sites-scraper) for eight+ IFCN certified fact checking sites in India. These scrapers pull text, images and videos of stories written by these sites.
+* [Scrapers](https://github.com/tattle-made/factchecking-sites-scraper) for eight+ IFCN certified fact checking sites in India. These scrapers pull text, images and videos of stories published by these sites.
 * Scraper to retrieve data from WhatsApp exports. You can see a report based on WhatsApp data collection [here](https://tattle.co.in/articles/covid-whatsapp-public-groups/).
 * A Telegram bot that people can send content to if they wish to push it to the archive.
 * [A list of databases](https://tattle.co.in/datasets) from Indian social media. 
