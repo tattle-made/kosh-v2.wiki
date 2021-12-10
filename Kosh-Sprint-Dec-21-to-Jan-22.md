@@ -6,10 +6,11 @@ We wish to host the following datasets on Kosh and open it up to public :
 
 Given the large size of some of the datasets, we would also like this data to be searchable via text, image, video and textual queries.
 
-In its current state, Kosh has a basic signup and authentication flow using JWT. Using this anyone can login into Kosh and see the hosted datasets. The datasets were added via API calls to kosh but this API currently has no access control, making it unsafe for public access. The process of adding datasets also relies heavily on the involvement of a tattle admin which is a bottleneck to adding more datasets by tattle team members or trusted partners. 
+# Current Status
+Currently, Kosh has a email based signup and authentication using JWT. Using this anyone can signup and login into Kosh and see the hosted datasets. The datasets were added via API calls to kosh but this API currently has no access control, making it unsafe for public access. The process of adding datasets also relies heavily on the involvement of a tattle admin which is a bottleneck to adding more datasets by tattle team members or trusted partners. 
 On the Search side, We have made progress on optimising the memory requirements of our search engine [Feluda](https://github.com/tattle-made/tattle-api). It supports indexing text, images and videos (of size < 20mb). This server has tested API endpoints to index and search text, images and video. Work needs to be done to integrate it with a Queue (RabbitMQ) and profile its memory and concurrency.
 
-We have scoped the missing tasks into Features that could be worked on independently to make incremental progress towards achieving the Goal
+We have scoped remaining tasks into the following Features that could be worked on independently to make incremental progress towards achieving the goal
 
 * Secure Public Access
 * Upload Media
@@ -29,7 +30,7 @@ domains : backend engineering, API design, frontend engineering, security, datab
 domains : backend engineering, API design, frontend engineering, security, database management(sql)
 
 ## Upload Media
-domains : backend engineering, API design, frontend engineering, security, database management(sql)
+**Domains** : backend engineering, API design, frontend engineering, security, database management(sql)
 
 ### Representative User Stories
 * As an admin I want to create users with the role editor and viewer
@@ -42,7 +43,7 @@ domains : backend engineering, API design, frontend engineering, security, datab
 * Bots and authorization tokens ([https://github.com/tattle-made/kosh-v2/discussions/9](discussion))
 
 ## Index Media
-domains : scripting(python, javascript), backend engineering(JS), frontend engineering(ReactJS), database management(mongo, sql), devops(Kubernetes, Github Actions), API integration
+**Domains** : scripting(python, javascript), backend engineering(JS), frontend engineering(ReactJS), database management(mongo, sql), devops(Kubernetes, Github Actions), API integration
 ### Representative User Stories
 * As an author, I want to write a script that I can run periodically to upload the data I have scraped to Kosh
 * As an admin, I want to check if all the data added to kosh has been indexed into Feluda
@@ -65,7 +66,7 @@ domains : scripting(python, javascript), backend engineering(JS), frontend engin
 * Evaluating Best practices for deploying kosh on kubernetes ([discussion](https://github.com/tattle-made/kosh-v2/discussions/8))
 
 ## Data Exploration
-domains : frontend engineering, api integration
+**Domains** : frontend engineering, api integration
 ### Representative User Stories 
 * As an author or viewer, I want to see the datasets hosted on Kosh
 * As an author or viewer, I want to be able to search for a text Media by the text snippets I remember it containing
