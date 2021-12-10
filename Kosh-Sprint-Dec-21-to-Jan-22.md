@@ -20,14 +20,13 @@ We have scoped remaining tasks into the following Features that could be worked 
 Any discussions on tweaking and adding to the scope can be found [here](https://github.com/tattle-made/kosh-v2/discussions/10)
 # Features
 ## Secure Public Access
-domains : backend engineering, API design, frontend engineering, security, database management(sql)
+**Domains** : backend engineering, API design, frontend engineering, security, database management(sql)
 
 ### Representative User Stories
 * As an admin I want to create users with the role author and viewer
 * As an admin I want to be able to delete or block users
 * As tattle I want to be sure that unauthorized access to the data is not possible
 * As tattle I want to be sure that a user can't add, edit or delete Media into a dataset that is not associated with them
-domains : backend engineering, API design, frontend engineering, security, database management(sql)
 
 ## Upload Media
 **Domains** : backend engineering, API design, frontend engineering, security, database management(sql)
