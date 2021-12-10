@@ -20,13 +20,39 @@ It is an ORM for mysql database.
 3. Flask Server
 4. Express(nodejs) Server
 
+# Scope 
+![Scope Diagram](https://user-images.githubusercontent.com/1415361/145526297-645c685d-8c14-438a-b295-368652d844ee.png)
+Note the grouping in the image implies similarity across items but each item can be treated as independent features with well defined boundaries.
 
+Any discussions on tweaking and adding to the scope can be found [here](https://github.com/tattle-made/kosh-v2/discussions/10)
 
-10:18
-Also you must feel free to ask me any doubts concerning these if you get stuck on any issues.
+## Access Control
+domains : backend engineering, API design, frontend engineering, security, database management(sql)
 
+## Roles and Capabilities
+domains : backend engineering, API design, frontend engineering, security, database management(sql)
 
-# Open Tasks
+## User Management
+domains : backend engineering, API design, frontend engineering, security, database management(sql)
 
-1. Evaluating Best practices for deploying kosh on kubernetes ([discussion](https://github.com/tattle-made/kosh-v2/discussions/8))
-2. Bots and authorization tokens ([https://github.com/tattle-made/kosh-v2/discussions/9](discussion))
+## Bot Management
+domains : backend engineering, API design, frontend engineering, security, database management(sql)
+
+**Relevant Links**
+* Bots and authorization tokens ([https://github.com/tattle-made/kosh-v2/discussions/9](discussion))
+
+## Create Indexers
+domains : scripting(python, javascript), management(mongo), devops(kubernetes, github actions), api integration
+
+## Index Monitor
+domains : backend engineering, frontend engineering, database management(sql)
+
+## Search Experience
+**Domains** : ml engineering, devops(kubernetes), frontend engineering, api integration
+
+**Relevant Links**
+* Evaluating Best practices for deploying kosh on kubernetes ([discussion](https://github.com/tattle-made/kosh-v2/discussions/8))
+
+## Data Exploration
+domains : frontend engineering, api integration
+
