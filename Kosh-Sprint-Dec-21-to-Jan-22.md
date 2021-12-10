@@ -63,7 +63,12 @@ domains : scripting(python, javascript), backend engineering(JS), frontend engin
 
 ## Data Exploration
 domains : frontend engineering, api integration
-
+### Representative User Stories 
+* As an author or viewer, I want to see the datasets hosted on Kosh
+* As an author or viewer, I want to be able to search for a text Media by the text snippets I remember it containing
+* As an author or viewer, I want to be upload an image on kosh and see if its present in Kosh
+* As an author or viewer, I want to upload a video and see duplicate or similar videos on Kosh
+* As an author or viewer, I want to write read what metadata a dataset has and query for it. eg author.name="akaash"
 
 # Onboarding 
 There are certain opinionated libraries and frameworks that we use heavily across our software stack that I think you’d benefit from reading up on. Some familiarity with these will help you ramp up on the code and also write your own code.
@@ -75,4 +80,4 @@ There are certain opinionated libraries and frameworks that we use heavily acros
 | |[Sequelize](https://sequelize.org/master/) | | ElasticSearch |
 | | | | RabbitMQ |
 
-Please reach out to tarunima@tattle.co.in or post to #tattle_tech on our [slack](tattle-workspace.slack.com) 
+Please reach out to tarunima@tattle.co.in or post to #tattle_tech on our [Slack](http://tattle-workspace.slack.com)
