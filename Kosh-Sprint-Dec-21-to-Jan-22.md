@@ -75,9 +75,9 @@ There are certain opinionated libraries and frameworks that we use heavily acros
 
 | Web App | Rest API | Search Server | DevOps |
 | --- | --- | --- | --- |
-| [Gatsby](https://www.gatsbyjs.com/) | Express |  | Kubernetes|
-| [Grommet](https://v2.grommet.io/components) | Flask | | Github Actions | 
-| |[Sequelize](https://sequelize.org/master/) | | ElasticSearch |
+| [Gatsby](https://www.gatsbyjs.com/) | Express |Flask  | Kubernetes|
+| [Grommet](https://v2.grommet.io/components) | [Sequelize](https://sequelize.org/master/) |[Transformers](https://huggingface.co/docs/transformers/index) | Github Actions | 
+| | | | ElasticSearch |
 | | | | RabbitMQ |
 
 Please reach out to tarunima@tattle.co.in or post to #tattle_tech on our [Slack](http://tattle-workspace.slack.com)
