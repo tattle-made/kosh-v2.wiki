@@ -9,11 +9,15 @@ Given the large size of some of the datasets, we would also like this data to be
 In its current state, Kosh has a basic signup and authentication flow using JWT. Using this anyone can login into Kosh and see the hosted datasets. The datasets were added via API calls to kosh but this API currently has no access control, making it unsafe for public access. The process of adding datasets also relies heavily on the involvement of a tattle admin which is a bottleneck to adding more datasets by tattle team members or trusted partners. 
 On the Search side, We have made progress on optimising the memory requirements of our search engine [Feluda](https://github.com/tattle-made/tattle-api). It supports indexing text, images and videos (of size < 20mb). This server has tested API endpoints to index and search text, images and video. Work needs to be done to integrate it with a Queue (RabbitMQ) and profile its memory and concurrency.
 
-We have broken the  out the missing features that could be worked on independently to make incremental progress towards achieving the Goal
+We have scoped the missing tasks into Features that could be worked on independently to make incremental progress towards achieving the Goal
 
-![Scope Diagram](https://user-images.githubusercontent.com/1415361/145526297-645c685d-8c14-438a-b295-368652d844ee.png)
-Note : the grouping in the image implies similarity across items but each item can be treated as independent features with well defined boundaries. Any discussions on tweaking and adding to the scope can be found [here](https://github.com/tattle-made/kosh-v2/discussions/10)
+* Secure Public Access
+* Upload Media
+* Index Media
+* Explore Datasets
 
+Any discussions on tweaking and adding to the scope can be found [here](https://github.com/tattle-made/kosh-v2/discussions/10)
+# Features
 ## Secure Public Access
 domains : backend engineering, API design, frontend engineering, security, database management(sql)
 
@@ -64,21 +68,11 @@ domains : frontend engineering, api integration
 # Onboarding 
 There are certain opinionated libraries and frameworks that we use heavily across our software stack that I think you’d benefit from reading up on. Some familiarity with these will help you ramp up on the code and also write your own code.
 
-## Web App 
-1. [Gatsby](https://www.gatsbyjs.com/)
-For the frontend, we use this framework. While you won’t need to use it directly since the project is already setup but if some build steps break, you might need to look under the hood.
-2. [Grommet](https://v2.grommet.io/components)
-It's a design system of sort that is very theme-able and customisable.
+| Web App | Rest API | Search Server | DevOps |
+| --- | --- | --- | --- |
+| [Gatsby](https://www.gatsbyjs.com/) | Express |  | Kubernetes|
+| [Grommet](https://v2.grommet.io/components) | Flask | | Github Actions | 
+| |[Sequelize](https://sequelize.org/master/) | | ElasticSearch |
+| | | | RabbitMQ |
 
-## REST API : 
-1. Express (NodeJS) Server
-
-## Search Server : 
-1. [Sequelize](https://sequelize.org/master/)
-It is an ORM for mysql database.
-
-## Infrastructure : 
-1. Elasticsearch
-2. RabbitMQ
-3. Flask Server
-4. Express(nodejs) Server
+Please reach out to tarunima@tattle.co.in or post to #tattle_tech on our [slack](tattle-workspace.slack.com) 
