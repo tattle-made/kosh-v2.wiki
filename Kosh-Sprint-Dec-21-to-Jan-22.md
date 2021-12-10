@@ -75,7 +75,7 @@ domains : frontend engineering, api integration
 
 # Onboarding 
 ## Semantics
-The various entities that you will deal with while working on Kosh have been named and defined [[here][Kosh-Semantics]]. Familiarising yourself with them will ensure that we all can discuss Kosh requirements and be on the same page.
+The various entities that you will deal with while working on Kosh have been named and defined [here](https://github.com/tattle-made/kosh-v2/wiki/Kosh-Semantics). Familiarising yourself with them will ensure that we all can discuss Kosh requirements and be on the same page.
 
 ## Prerequisites
 There are certain opinionated libraries and frameworks that we use heavily across our software stack that I think you’d benefit from reading up on. Some familiarity with these will help you ramp up on the code and also write your own code.
