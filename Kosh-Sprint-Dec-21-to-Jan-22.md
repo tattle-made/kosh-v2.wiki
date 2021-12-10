@@ -49,6 +49,9 @@ domains : scripting(python, javascript), backend engineering(JS), frontend engin
 * As an admin I want to retry failed index jobs
 * As an admin I want to prevent certain posts from getting Indexed in future
 
+### Relevant Links
+* Index Media Feature [discussion](https://github.com/tattle-made/kosh-v2/discussions/11)
+
 ## Explore Datasets
 **Domains** : ml engineering, devops(kubernetes), frontend engineering, api integration
 ### Representative User Stories 
