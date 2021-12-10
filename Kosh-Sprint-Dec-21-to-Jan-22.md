@@ -1,3 +1,66 @@
+# Goal 
+We wish to host the following datasets on Kosh and open it up to public : 
+1. [Checkmate](https://arxiv.org/abs/2010.13387)
+2. [FearSpeech Dataset](https://arxiv.org/abs/2102.03870)
+3. [Factcheck Articles Media Dataset](https://services.tattle.co.in/khoj/explore)
+
+Given the large size of some of the datasets, we would also like this data to be searchable via text, image, video and textual queries.
+
+In its current state, Kosh has a basic signup and authentication flow using JWT. Using this anyone can login into Kosh and see the hosted datasets. The datasets were added via API calls to kosh but this API currently has no access control, making it unsafe for public access. The process of adding datasets also relies heavily on the involvement of a tattle admin which is a bottleneck to adding more datasets by tattle team members or trusted partners. 
+On the Search side, We have made progress on optimising the memory requirements of our search engine [Feluda](https://github.com/tattle-made/tattle-api). It supports indexing text, images and videos (of size < 20mb). This server has tested API endpoints to index and search text, images and video. Work needs to be done to integrate it with a Queue (RabbitMQ) and profile its memory and concurrency.
+
+We have broken the  out the missing features that could be worked on independently to make incremental progress towards achieving the Goal
+
+![Scope Diagram](https://user-images.githubusercontent.com/1415361/145526297-645c685d-8c14-438a-b295-368652d844ee.png)
+Note : the grouping in the image implies similarity across items but each item can be treated as independent features with well defined boundaries. Any discussions on tweaking and adding to the scope can be found [here](https://github.com/tattle-made/kosh-v2/discussions/10)
+
+## Secure Public Access
+domains : backend engineering, API design, frontend engineering, security, database management(sql)
+
+### Representative User Stories
+* As an admin I want to create users with the role author and viewer
+* As an admin I want to be able to delete or block users
+* As tattle I want to be sure that unauthorized access to the data is not possible
+* As tattle I want to be sure that a user can't add, edit or delete Media into a dataset that is not associated with them
+domains : backend engineering, API design, frontend engineering, security, database management(sql)
+
+## Upload Media
+domains : backend engineering, API design, frontend engineering, security, database management(sql)
+
+### Representative User Stories
+* As an admin I want to create users with the role editor and viewer
+* As an admin I want to be able to delete or block users
+* As tattle I want to be sure that unauthorized access to the data is not possible
+* As tattle I want to be sure that a bot can't add, edit or delete Media into a dataset that is not associated with it.
+* As an author, i want to manage my bot's access to kosh
+
+**Relevant Links**
+* Bots and authorization tokens ([https://github.com/tattle-made/kosh-v2/discussions/9](discussion))
+
+## Index Media
+domains : scripting(python, javascript), backend engineering(JS), frontend engineering(ReactJS), database management(mongo, sql), devops(Kubernetes, Github Actions), API integration
+### Representative User Stories
+* As an author, I want to write a script that I can run periodically to upload the data I have scraped to Kosh
+* As an admin, I want to check if all the data added to kosh has been indexed into Feluda
+* As an admin I want to retry failed index jobs
+* As an admin I want to prevent certain posts from getting Indexed in future
+
+## Explore Datasets
+**Domains** : ml engineering, devops(kubernetes), frontend engineering, api integration
+### Representative User Stories 
+* As an author or viewer, I want to see the datasets hosted on Kosh
+* As an author or viewer, I want to be able to search for a text Media by the text snippets I remember it containing
+* As an author or viewer, I want to be upload an image on kosh and see if its present in Kosh
+* As an author or viewer, I want to upload a video and see duplicate or similar videos on Kosh
+* As an author or viewer, I want to write read what metadata a dataset has and query for it. eg author.name="akaash"
+
+**Relevant Links**
+* Evaluating Best practices for deploying kosh on kubernetes ([discussion](https://github.com/tattle-made/kosh-v2/discussions/8))
+
+## Data Exploration
+domains : frontend engineering, api integration
+
+
 # Onboarding 
 There are certain opinionated libraries and frameworks that we use heavily across our software stack that I think you’d benefit from reading up on. Some familiarity with these will help you ramp up on the code and also write your own code.
 
@@ -19,40 +82,3 @@ It is an ORM for mysql database.
 2. RabbitMQ
 3. Flask Server
 4. Express(nodejs) Server
-
-# Scope 
-![Scope Diagram](https://user-images.githubusercontent.com/1415361/145526297-645c685d-8c14-438a-b295-368652d844ee.png)
-Note the grouping in the image implies similarity across items but each item can be treated as independent features with well defined boundaries.
-
-Any discussions on tweaking and adding to the scope can be found [here](https://github.com/tattle-made/kosh-v2/discussions/10)
-
-## Access Control
-domains : backend engineering, API design, frontend engineering, security, database management(sql)
-
-## Roles and Capabilities
-domains : backend engineering, API design, frontend engineering, security, database management(sql)
-
-## User Management
-domains : backend engineering, API design, frontend engineering, security, database management(sql)
-
-## Bot Management
-domains : backend engineering, API design, frontend engineering, security, database management(sql)
-
-**Relevant Links**
-* Bots and authorization tokens ([https://github.com/tattle-made/kosh-v2/discussions/9](discussion))
-
-## Create Indexers
-domains : scripting(python, javascript), management(mongo), devops(kubernetes, github actions), api integration
-
-## Index Monitor
-domains : backend engineering, frontend engineering, database management(sql)
-
-## Search Experience
-**Domains** : ml engineering, devops(kubernetes), frontend engineering, api integration
-
-**Relevant Links**
-* Evaluating Best practices for deploying kosh on kubernetes ([discussion](https://github.com/tattle-made/kosh-v2/discussions/8))
-
-## Data Exploration
-domains : frontend engineering, api integration
-
