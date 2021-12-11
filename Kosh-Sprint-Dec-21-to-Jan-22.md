@@ -32,10 +32,6 @@ Any discussions on tweaking and adding to the scope can be found [here](https://
 **Domains** : backend engineering, API design, frontend engineering, security, database management(sql)
 
 ### Representative User Stories
-* As an admin I want to create users with the role editor and viewer
-* As an admin I want to be able to delete or block users
-* As tattle I want to be sure that unauthorized access to the data is not possible
-* As tattle I want to be sure that a bot can't add, edit or delete Media into a dataset that is not associated with it.
 * As an author, i want to manage my bot's access to kosh
 
 **Relevant Links**
