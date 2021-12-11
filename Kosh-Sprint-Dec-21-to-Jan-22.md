@@ -60,15 +60,6 @@ Any discussions on tweaking and adding to the scope can be found [here](https://
 **Relevant Links**
 * Evaluating Best practices for deploying kosh on kubernetes ([discussion](https://github.com/tattle-made/kosh-v2/discussions/8))
 
-## Data Exploration
-**Domains** : frontend engineering, api integration
-### Representative User Stories 
-* As an author or viewer, I want to see the datasets hosted on Kosh
-* As an author or viewer, I want to be able to search for a text Media by the text snippets I remember it containing
-* As an author or viewer, I want to be upload an image on kosh and see if its present in Kosh
-* As an author or viewer, I want to upload a video and see duplicate or similar videos on Kosh
-* As an author or viewer, I want to write read what metadata a dataset has and query for it. eg author.name="akaash"
-
 # Onboarding 
 ## Semantics
 The various entities that you will deal with while working on Kosh have been named and defined [here](https://github.com/tattle-made/kosh-v2/wiki/Kosh-Semantics). Familiarising yourself with them will ensure that we all can discuss Kosh requirements and be on the same page.
