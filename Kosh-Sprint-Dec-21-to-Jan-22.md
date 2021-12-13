@@ -36,7 +36,7 @@ Any discussions on tweaking and adding to the scope can be found [here](https://
 * As an author, I want to write a script that I can run periodically to upload the data I have scraped to Kosh 
 
 **Relevant Links**
-* Bots and authorization tokens ([https://github.com/tattle-made/kosh-v2/discussions/9](discussion))
+* Bots and authorization tokens ([discussion](https://github.com/tattle-made/kosh-v2/discussions/9))
 
 ## Index Media
 **Domains** : scripting(python, javascript), backend engineering(JS), frontend engineering(ReactJS), database management(mongo, sql), devops(Kubernetes, Github Actions), API integration
