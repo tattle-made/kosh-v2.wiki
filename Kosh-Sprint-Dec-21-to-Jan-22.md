@@ -33,6 +33,7 @@ Any discussions on tweaking and adding to the scope can be found [here](https://
 
 ### Representative User Stories
 * As an author, i want to manage my bot's access to kosh
+* As an author, I want to write a script that I can run periodically to upload the data I have scraped to Kosh 
 
 **Relevant Links**
 * Bots and authorization tokens ([https://github.com/tattle-made/kosh-v2/discussions/9](discussion))
@@ -40,7 +41,6 @@ Any discussions on tweaking and adding to the scope can be found [here](https://
 ## Index Media
 **Domains** : scripting(python, javascript), backend engineering(JS), frontend engineering(ReactJS), database management(mongo, sql), devops(Kubernetes, Github Actions), API integration
 ### Representative User Stories
-* As an author, I want to write a script that I can run periodically to upload the data I have scraped to Kosh
 * As an admin, I want to check if all the data added to kosh has been indexed into Feluda
 * As an admin I want to retry failed index jobs
 * As an admin I want to prevent certain posts from getting Indexed in future
