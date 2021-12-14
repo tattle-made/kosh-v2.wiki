@@ -1,8 +1,9 @@
 # Goal 
 We wish to host the following datasets on Kosh and open it up to public : 
-1. [Checkmate](https://arxiv.org/abs/2010.13387)
+1. [Kazemi et al](https://arxiv.org/abs/2106.00853)
 2. [FearSpeech Dataset](https://arxiv.org/abs/2102.03870)
 3. [Factcheck Articles Media Dataset](https://services.tattle.co.in/khoj/explore)
+4. [Reis et al.](https://ojs.aaai.org/index.php/ICWSM/article/view/7356)
 
 Given the large size of some of the datasets, we would also like this data to be searchable via text, image, video and textual queries.
 
